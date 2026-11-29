@@ -1,0 +1,13 @@
+part_id,description,specification,unit,stock_quantity,catalogue_unit_price,currency,criticality
+SP-1001,Sea-water pump mechanical seal,Pump model SWP-80; shaft 40 mm; carbon/ceramic,pcs,12,18500,INR,Critical
+SP-1002,Marine fuel filter element,Engine series MFE-220; 10 micron,pcs,35,2450,INR,High
+SP-1003,Centrifugal pump bearing,Bearing 6312-2RS; 60 x 130 x 31 mm,pcs,8,7200,INR,High
+SP-1004,Hydraulic hose assembly,DN25; 2 m; 250 bar working pressure,pcs,4,9600,INR,Critical
+SP-1005,Brass sea-water strainer basket,For strainer model BWS-6; 6 inch,pcs,0,5400,INR,Medium
+SP-1006,Gasket sheet,Compressed fibre; 2 mm; 1 m x 1 m,sheet,20,1800,INR,Medium
+SP-1007,Emergency fire pump impeller,Bronze; compatible with EFP-40,pcs,2,32500,INR,Critical
+SP-1008,Pressure gauge,0–16 bar; 100 mm dial; bottom entry,pcs,16,3100,INR,Medium
+SP-1009,Flexible coupling insert,Size FCL-90; oil-resistant elastomer,pcs,10,2750,INR,Low
+SP-1010,O-ring kit,NBR assortment; metric sizes; 120-piece kit,kit,6,2200,INR,Low
+SP-1011,Air compressor intake valve,Model ACV-15; stainless steel,pcs,3,14800,INR,High
+SP-1012,Bilge pump float switch,12/24 V DC; cable length 3 m,pcs,0,3900,INR,High

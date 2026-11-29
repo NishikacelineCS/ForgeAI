@@ -1,0 +1,37 @@
+[
+  {
+    "iteration": 1,
+    "category": "prompt_defect",
+    "what_changed": "PATCH prompt defect: When the context contains the fact, copy the fact's wording into the answer and cite the source file.",
+    "why": "The context contained the facts, but the answer did not use them.",
+    "case_ids": [
+      "a-02",
+      "a-06",
+      "a-09",
+      "a-10",
+      "m-02"
+    ],
+    "score_before": 0.7,
+    "score_after": 0.8,
+    "pass_before": 14,
+    "pass_after": 16,
+    "total": 20
+  },
+  {
+    "iteration": 2,
+    "category": "prompt_defect",
+    "what_changed": "PATCH prompt defect: When the context contains the fact, copy the fact's wording into the answer and cite the source file.",
+    "why": "The context contained the facts, but the answer did not use them.",
+    "case_ids": [
+      "a-06",
+      "amb-02",
+      "m-01",
+      "m-02"
+    ],
+    "score_before": 0.8,
+    "score_after": 0.0,
+    "pass_before": 16,
+    "pass_after": 0,
+    "total": 20
+  }
+]

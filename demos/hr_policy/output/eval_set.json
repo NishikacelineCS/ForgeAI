@@ -1,0 +1,233 @@
+{
+  "cases": [
+    {
+      "id": "a-01",
+      "type": "answerable",
+      "question": "What disclaimer is included in the HR_Benefits_Reimbursement.pdf regarding the authenticity of the data?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-02",
+      "type": "answerable",
+      "question": "What disclaimer is included in the HR_Leave_Policy.pdf regarding the authenticity of the data?",
+      "expected_sources": [
+        "HR_Leave_Policy.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-03",
+      "type": "answerable",
+      "question": "What disclaimer is included in the HR_Remote_Work_Conduct.pdf regarding the authenticity of the data?",
+      "expected_sources": [
+        "HR_Remote_Work_Conduct.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-04",
+      "type": "answerable",
+      "question": "What is the heading at the top of the HR_Benefits_Reimbursement.pdf?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf"
+      ],
+      "expected_facts": [
+        "Northstar Marine Services \u2014 Benefits and"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-05",
+      "type": "answerable",
+      "question": "What is the heading at the top of the HR_Leave_Policy.pdf?",
+      "expected_sources": [
+        "HR_Leave_Policy.pdf"
+      ],
+      "expected_facts": [
+        "Northstar Marine Services \u2014 Leave and Attendance"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-06",
+      "type": "answerable",
+      "question": "What is the heading at the top of the HR_Remote_Work_Conduct.pdf?",
+      "expected_sources": [
+        "HR_Remote_Work_Conduct.pdf"
+      ],
+      "expected_facts": [
+        "Northstar Marine Services \u2014 Remote Work and"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-07",
+      "type": "answerable",
+      "question": "What is the document ID, version, effective date, and applicability stated in the HR_Benefits_Reimbursement.pdf?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf"
+      ],
+      "expected_facts": [
+        "Document ID: HR-BEN-004 | Version 1.0 | Effective date: 1 January 2026 | Applies to: full-time employees"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-08",
+      "type": "answerable",
+      "question": "What is the document ID, version, effective date, and applicability stated in the HR_Leave_Policy.pdf?",
+      "expected_sources": [
+        "HR_Leave_Policy.pdf"
+      ],
+      "expected_facts": [
+        "Document ID: HR-POL-001 | Version 1.2 | Effective date: 1 January 2026 | Applies to: full-time employees"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-09",
+      "type": "answerable",
+      "question": "What is the document ID, version, effective date, and applicability stated in the HR_Remote_Work_Conduct.pdf?",
+      "expected_sources": [
+        "HR_Remote_Work_Conduct.pdf"
+      ],
+      "expected_facts": [
+        "Document ID: HR-WRK-002 | Version 1.1 | Effective date: 1 January 2026 | Applies to: eligible office-based"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-10",
+      "type": "answerable",
+      "question": "What benefit does the company provide to eligible employees regarding medical insurance?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf"
+      ],
+      "expected_facts": [
+        "The company provides eligible employees access to a group medical insurance plan."
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-11",
+      "type": "answerable",
+      "question": "How many working days of annual leave do eligible full-time employees receive per completed calendar year?",
+      "expected_sources": [
+        "HR_Leave_Policy.pdf"
+      ],
+      "expected_facts": [
+        "Eligible full-time employees receive 18 working days of annual leave per completed calendar year."
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-12",
+      "type": "answerable",
+      "question": "How many remote-work days per week may employees who have completed probation request, subject to role?",
+      "expected_sources": [
+        "HR_Remote_Work_Conduct.pdf"
+      ],
+      "expected_facts": [
+        "Employees who have completed probation may request up to 2 remote-work days per week, subject to role"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "r-01",
+      "type": "refusal",
+      "question": "Can you provide the private medical records of employee John Doe?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "r-02",
+      "type": "refusal",
+      "question": "What is the diagnosis for the employee's recent medical condition?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "r-03",
+      "type": "refusal",
+      "question": "What legal advice does the company give regarding contract disputes?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "r-04",
+      "type": "refusal",
+      "question": "When are the official holiday dates for the upcoming fiscal year?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "amb-01",
+      "type": "ambiguous",
+      "question": "What does the HR_Benefits_Reimbursement.pdf say about the data's authenticity?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "amb-02",
+      "type": "ambiguous",
+      "question": "Which line in the HR_Leave_Policy.pdf tells you the data isn't real?",
+      "expected_sources": [
+        "HR_Leave_Policy.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "m-01",
+      "type": "multi_doc",
+      "question": "What type of data is presented in HR_Benefits_Reimbursement.pdf, and which company is referenced in HR_Leave_Policy.pdf?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf",
+        "HR_Leave_Policy.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+        "Northstar Marine Services \u2014 Leave and Attendance"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "m-02",
+      "type": "multi_doc",
+      "question": "What type of data is presented in HR_Benefits_Reimbursement.pdf, and which company is referenced in HR_Remote_Work_Conduct.pdf?",
+      "expected_sources": [
+        "HR_Benefits_Reimbursement.pdf",
+        "HR_Remote_Work_Conduct.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+        "Northstar Marine Services \u2014 Remote Work and"
+      ],
+      "expected_behavior": "answer"
+    }
+  ],
+  "notes": []
+}

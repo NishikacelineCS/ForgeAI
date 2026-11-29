@@ -1,0 +1,17 @@
+[
+  {
+    "iteration": 1,
+    "category": "wrong_refusal",
+    "what_changed": "PATCH wrong refusal: Follow the expected behavior for these questions.",
+    "why": "The agent refused an answerable question or answered an out-of-scope one.",
+    "case_ids": [
+      "amb-01",
+      "m-01"
+    ],
+    "score_before": 0.8,
+    "score_after": 0.75,
+    "pass_before": 16,
+    "pass_after": 15,
+    "total": 20
+  }
+]

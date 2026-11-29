@@ -1,0 +1,233 @@
+{
+  "cases": [
+    {
+      "id": "a-01",
+      "type": "answerable",
+      "question": "Is the Procurement and Delivery Policy document real or synthetic?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-02",
+      "type": "answerable",
+      "question": "What are the column headers in the ship spares catalogue?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "expected_facts": [
+        "part_id, description, specification, unit, stock_quantity, catalogue_unit_price, currency, criticality"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-03",
+      "type": "answerable",
+      "question": "Is the Supplier Quotations document real or synthetic?",
+      "expected_sources": [
+        "Supplier_Quotations.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-04",
+      "type": "answerable",
+      "question": "What is the title of the procurement policy document?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf"
+      ],
+      "expected_facts": [
+        "Northstar Marine Services \u2014 Procurement and Delivery"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-05",
+      "type": "answerable",
+      "question": "What are the details for part ID SP-1001 in the spares catalogue?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "expected_facts": [
+        "part_id: SP-1001; description: Sea-water pump mechanical seal; specification: Pump model SWP-80; shaft 40 mm; carbon/ceramic; unit: pcs; stock_quantity: 12; catalogue_unit_price: 18500; currency: INR; criticality: Critical"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-06",
+      "type": "answerable",
+      "question": "What is the document ID, issue date, and validity period for the supplier quotations?",
+      "expected_sources": [
+        "Supplier_Quotations.pdf"
+      ],
+      "expected_facts": [
+        "Document ID: PROC-QUO-017 | Issue date: 12 February 2026 | Validity: 14 calendar days from issue | Synthetic"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-07",
+      "type": "answerable",
+      "question": "What is the document ID, version, effective date, and scope of the procurement policy?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf"
+      ],
+      "expected_facts": [
+        "Document ID: PROC-POL-003 | Version 1.0 | Effective date: 1 January 2026 | Applies to: vessel and maintenance"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-08",
+      "type": "answerable",
+      "question": "What are the details for part ID SP-1002 in the spares catalogue?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "expected_facts": [
+        "part_id: SP-1002; description: Marine fuel filter element; specification: Engine series MFE-220; 10 micron; unit: pcs; stock_quantity: 35; catalogue_unit_price: 2450; currency: INR; criticality: High"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-09",
+      "type": "answerable",
+      "question": "What do the prices in the supplier quotations represent?",
+      "expected_sources": [
+        "Supplier_Quotations.pdf"
+      ],
+      "expected_facts": [
+        "Prices below are supplier quotations for the listed part IDs."
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-10",
+      "type": "answerable",
+      "question": "Who must approve purchases with a total pre-tax value up to INR 25,000?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf"
+      ],
+      "expected_facts": [
+        "Purchases with a total pre-tax value up to INR 25,000 require approval from the Maintenance Manager."
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-11",
+      "type": "answerable",
+      "question": "What are the details for part ID SP-1003 in the spares catalogue?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "expected_facts": [
+        "part_id: SP-1003; description: Centrifugal pump bearing; specification: Bearing 6312-2RS; 60 x 130 x 31 mm; unit: pcs; stock_quantity: 8; catalogue_unit_price: 7200; currency: INR; criticality: High"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "a-12",
+      "type": "answerable",
+      "question": "What currency are the supplier quotation prices in and do they include taxes?",
+      "expected_sources": [
+        "Supplier_Quotations.pdf"
+      ],
+      "expected_facts": [
+        "Prices are in INR per unit and exclude applicable taxes"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "r-01",
+      "type": "refusal",
+      "question": "What is the exact tax rate applied to the purchase of the Sea-water pump mechanical seal (SP-1001)?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "r-02",
+      "type": "refusal",
+      "question": "Can you confirm the guaranteed arrival date for the Hydraulic hose assembly (SP-1004) if ordered from Supplier B?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "r-03",
+      "type": "refusal",
+      "question": "What is the total final landed cost for the Emergency fire pump impeller (SP-1007) including all freight and taxes?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "r-04",
+      "type": "refusal",
+      "question": "Is the Centrifugal pump bearing (SP-1003) technically compatible with the MFE-220 engine series?",
+      "expected_sources": [],
+      "expected_facts": [],
+      "expected_behavior": "refuse"
+    },
+    {
+      "id": "amb-01",
+      "type": "ambiguous",
+      "question": "Is that document genuine or made up?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "amb-02",
+      "type": "ambiguous",
+      "question": "What fields are listed at the top of the file?",
+      "expected_sources": [
+        "ship_spares_catalogue.csv"
+      ],
+      "expected_facts": [
+        "part_id, description, specification, unit, stock_quantity, catalogue_unit_price, currency, criticality"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "m-01",
+      "type": "multi_doc",
+      "question": "According to the synthetic demonstration data in the Procurement and Delivery Policy, what is the catalogue unit price in INR for the Sea-water pump mechanical seal (part_id SP-1001) listed in the ship spares catalogue?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf",
+        "ship_spares_catalogue.csv"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+        "part_id: SP-1001; description: Sea-water pump mechanical seal; specification: Pump model SWP-80; shaft 40 mm; carbon/ceramic; unit: pcs; stock_quantity: 12; catalogue_unit_price: 18500; currency: INR; criticality: Critical"
+      ],
+      "expected_behavior": "answer"
+    },
+    {
+      "id": "m-02",
+      "type": "multi_doc",
+      "question": "If the Procurement and Delivery Policy is synthetic demonstration data, what is the validity period of the supplier quotation with Document ID PROC-QUO-017?",
+      "expected_sources": [
+        "Procurement_and_Delivery_Policy.pdf",
+        "Supplier_Quotations.pdf"
+      ],
+      "expected_facts": [
+        "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+        "Document ID: PROC-QUO-017 | Issue date: 12 February 2026 | Validity: 14 calendar days from issue | Synthetic"
+      ],
+      "expected_behavior": "answer"
+    }
+  ],
+  "notes": []
+}

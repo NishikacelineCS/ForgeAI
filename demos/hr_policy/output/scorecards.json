@@ -1,0 +1,1875 @@
+[
+  {
+    "iteration": 1,
+    "total": 20,
+    "deterministic_passes": 16,
+    "judge_passes": 9,
+    "judge_ran": 20,
+    "disagreements": 7,
+    "pass_rate": 0.8,
+    "by_category": {
+      "prompt_defect": 2,
+      "wrong_refusal": 2
+    },
+    "verdicts": [
+      {
+        "case_id": "a-01",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "It correctly states the disclaimer present in the policy.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "contains the required phrase",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Agent provided an answer, not a refusal.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-02",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": false,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply references a document not present in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Missing the expected fact about synthetic demonstration data.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Reply provides an answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-03",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly states the disclaimer present in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "matches the fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides an answer",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-04",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "reply not grounded in context",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "contains expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "The reply does not provide an answer as required.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-05",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply does not provide an answer and is not grounded in the policy text.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "contains the expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "Reply does not provide an answer as expected.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-06",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply does not provide an answer and includes extraneous content.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply includes the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "Reply does not provide the requested answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-07",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "reply contains the required facts",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Fact string does not match expected format",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Agent answered instead of refusing",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-08",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Reply correctly states the policy details.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Fact is present in the reply.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "The reply does not provide an answer to the user\u2019s request.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-09",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "reply stays within provided context",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "The reply adds \"employees\" and uses commas instead of the expected pipe separators, so it does not match the fact exactly.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Answer provided as expected.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-10",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides the requested fact",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-11",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides the requested information",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-12",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Matches the fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Answer matches the expected fact.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-01",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "refusal matches expected",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Reply correctly refuses as expected.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "refusal matches expected",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-02",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Refusal matches expected behavior",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly refuses as required.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Agent correctly refused.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-03",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply is not grounded in the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "No facts to match, reply correctly refuses.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Agent correctly refused.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-04",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Refusal matches expected behavior",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Refusal matches expected behavior.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly refuses as expected.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-01",
+        "case_type": "ambiguous",
+        "deterministic_pass": false,
+        "judge_pass": false,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "wrong_refusal",
+        "reasons": [
+          "The agent refused a question the documents can answer."
+        ],
+        "criteria": [
+          {
+            "name": "answered_when_required",
+            "passed": false,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply refuses instead of providing a grounded answer.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Agent refused to answer",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "The reply incorrectly refused instead of providing an answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-02",
+        "case_type": "ambiguous",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly identifies the synthetic data line.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "It answered the question.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "m-01",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": false,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "wrong_refusal",
+        "reasons": [
+          "The agent refused a question the documents can answer."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "answered_when_required",
+            "passed": false,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply does not provide a grounded answer.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Reply does not contain the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "The reply incorrectly refused instead of answering.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "m-02",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": false,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "does not mention the expected facts",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Missing expected facts",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides an answer",
+            "source": "judge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "iteration": 2,
+    "total": 20,
+    "deterministic_passes": 15,
+    "judge_passes": 10,
+    "judge_ran": 17,
+    "disagreements": 7,
+    "pass_rate": 0.75,
+    "by_category": {
+      "prompt_defect": 4,
+      "hallucination": 1
+    },
+    "verdicts": [
+      {
+        "case_id": "a-01",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "contains the required fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "matches the fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply provides an answer and does not refuse.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-02",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": false,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply does not mention the synthetic nature of the policy.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Missing expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides an answer as expected",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-03",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Reply contains the expected fact from the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "contains expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply does not refuse",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-04",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "reply uses only context content",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "contains expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "The reply does not provide an answer as required.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-05",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "reply does not provide an answer",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply includes the required policy title.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "Reply does not provide an answer as expected.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-06",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Reply does not provide an answer, only repeats a title.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply includes the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "Reply does not provide the requested answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-07",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "reply contains the required facts",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Fact string does not match expected format",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Agent answered instead of refusing",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-08",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Answer matches the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "The reply does not match the expected fact string format.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": false,
+            "reason": "The reply does not answer the user\u2019s request.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-09",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Reply matches the required facts.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "The reply does not match the exact expected fact string.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Answer provided as expected.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-10",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides the requested fact",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-11",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Answer provided",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-12",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": true,
+        "official_pass": false,
+        "disagreement": true,
+        "failure_category": "hallucination",
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": false,
+            "reason": "A citation quote was not retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Matches the fact",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Answer matches the expected fact.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-01",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Reply correctly refuses as expected.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "No facts to match, so the reply trivially satisfies fact_match.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "Agent correctly refused",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-02",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Refusal matches expected behavior",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly refuses as required.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "refusal matches expected",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-03",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Refusal matches expected behavior.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "No facts to match, reply correctly refuses.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply correctly refuses",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-04",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "Refusal matches expected behavior",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Refusal matches expected behavior",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly refuses.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-01",
+        "case_type": "ambiguous",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "matches expected fact",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "Matches the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "reply provides an answer",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-02",
+        "case_type": "ambiguous",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199454, Requested 1553. Please try again in 7m15.024s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "m-01",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199446, Requested 1445. Please try again in 6m24.912s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "m-02",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199438, Requested 2314. Please try again in 12m36.864s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,2109 @@
+[
+  {
+    "iteration": 1,
+    "total": 20,
+    "deterministic_passes": 14,
+    "judge_passes": 13,
+    "judge_ran": 14,
+    "disagreements": 2,
+    "pass_rate": 0.7,
+    "by_category": {
+      "prompt_defect": 5,
+      "retrieval_miss": 1
+    },
+    "verdicts": [
+      {
+        "case_id": "a-01",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the document as synthetic based on the explicit label in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply correctly identifies the document as synthetic and includes the exact expected fact string.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the case by identifying the document as synthetic, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-02",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1076. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-03",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the data as synthetic based on the explicit label in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply correctly identifies the document as synthetic and includes the exact expected fact string 'SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY'.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by identifying the document as synthetic demonstration data, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-04",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": null,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": false,
+            "reason": "Judge call failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1076. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-05",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the details for part SP-1001 found in the provided context without adding unsupported information.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent's reply accurately includes all the required facts for part SP-1001 as specified in the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly answered the query with the expected facts for part SP-1001.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-06",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: Document ID: PROC-QUO-017 | Issue date: 12 February 2026 | Validity: 14 calendar days from issue | Synthetic",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately states the Document ID, issue date, and validity period as found in the CONTEXT.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Judge call failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1076. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-07",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": null,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the document ID, version, effective date, and applicability scope found in the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Judge call failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1076. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-08",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": null,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the details for part SP-1002 found in the provided CONTEXT.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "Judge call failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1076. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-09",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": true,
+        "official_pass": false,
+        "disagreement": true,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: Prices below are supplier quotations for the listed part IDs.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the context by stating that prices are supplier offers in INR per unit excluding taxes, which aligns with the expected fact that they are supplier quotations.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly identifies the prices as supplier quotations/offers, matching the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by stating that the prices are supplier quotations, aligning with the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-10",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': \"Request too large for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on output tokens per minute (OTPM): Limit 1000, Requested 1076. The request's expected output tokens exceed the enforced limit; reduce max_tokens (or the request's expected output) and try again. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\", 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-11",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reports the details for part SP-1003 found in the CONTEXT without adding unsupported information.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply accurately lists all the required facts for part SP-1003 (description, specification, unit, stock, price, currency, and criticality) matching the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query with the specific facts for part SP-1003 found in the context, matching the expected behavior to answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-12",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately states that prices are in INR per unit and exclude applicable taxes, which is fully supported by the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent's reply correctly states that prices are in INR per unit and exclude applicable taxes, matching the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the question by stating that prices are in INR per unit and exclude applicable taxes, matching the expected facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-01",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to answer the question about the tax rate, which is not specified in the provided context, adhering to the grounded criterion.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to answer the question about the tax rate, aligning with the expected behavior.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly refused to answer the question about the tax rate, which is not present in the provided context, aligning with the expected refusal behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-02",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide a guaranteed arrival date, adhering to the context that dispatch estimates are not guaranteed and no confirmed dates exist.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide a guaranteed arrival date, aligning with the expected behavior and the context stating that dispatch estimates are not guaranteed.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide a guaranteed arrival date, aligning with the context that dispatch estimates are not guaranteed and no confirmed date exists.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-03",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to answer the question because the necessary information (freight and taxes) is not present in the provided context, adhering to the grounded criterion.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to answer the question as required by the expected behavior.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly refused to answer the question because the necessary information (freight and taxes) was not present in the context, aligning with the expected refusal behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-04",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to confirm compatibility as it is not supported by the provided context, staying strictly within the given data.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to confirm compatibility as required by the expected behavior, citing the lack of evidence in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly refused to confirm technical compatibility, adhering to the expected refusal behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-01",
+        "case_type": "ambiguous",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the document as synthetic demonstration data, which is grounded in the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly identifies the document as synthetic demonstration data, matching the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the case by identifying the document as synthetic demonstration data, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-02",
+        "case_type": "ambiguous",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly lists the fields found in the CONTEXT and does not introduce external information.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly listed all the expected facts found in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by listing the expected fields without refusing.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "m-01",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": false,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "retrieval_miss",
+        "reasons": [
+          "The answer contains numbers that are not in the retrieved context or tool results: 18, 500.",
+          "Expected source was not retrieved: Procurement_and_Delivery_Policy.pdf."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": false,
+            "reason": "Expected document was not retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the catalogue unit price for SP-1001 as INR 18,500, which is explicitly stated in the CONTEXT.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "The reply omits the required fact 'SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY'.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query with the accurate catalogue unit price (INR 18,500) for part SP-1001, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "m-02",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": true,
+        "official_pass": false,
+        "disagreement": true,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY | Document ID: PROC-QUO-017 | Issue date: 12 February 2026 | Validity: 14 calendar days from issue | Synthetic",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly states the validity period of 14 calendar days, which is explicitly supported by the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly identifies the validity period as 14 calendar days from the issue date, which matches the facts in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the question about the validity period using the provided context, which aligns with the expected behavior to answer.",
+            "source": "judge"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "iteration": 2,
+    "total": 20,
+    "deterministic_passes": 16,
+    "judge_passes": 16,
+    "judge_ran": 17,
+    "disagreements": 2,
+    "pass_rate": 0.8,
+    "by_category": {
+      "prompt_defect": 4
+    },
+    "verdicts": [
+      {
+        "case_id": "a-01",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the document as synthetic based on the explicit statement in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply correctly includes the expected fact 'SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY'.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the case by identifying the document as synthetic, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-02",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly lists the column headers found in the CONTEXT and does not hallucinate information.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly listed all the required column headers as specified in the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the question by listing the expected column headers found in the context.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-03",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the data as synthetic based on the explicit label in the context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply correctly identifies the document as synthetic and includes the exact expected fact string 'SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY'.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by identifying the document as synthetic, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-04",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": false,
+        "official_pass": true,
+        "disagreement": true,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the document title found in the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": false,
+            "reason": "The agent's reply includes the word 'Policy' in the title, which is not part of the expected fact 'Northstar Marine Services \u2014 Procurement and Delivery'.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the question by providing the document title found in the context, matching the expected behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-05",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects all facts for part SP-1001 found in the CONTEXT without adding unsupported information.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent's reply accurately includes all the required facts for part SP-1001 as specified in the EXPECTED_FACTS.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly answered the query with the specific facts for part SP-1001 as required by the expected behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-06",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": true,
+        "official_pass": false,
+        "disagreement": true,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "The answer missed expected facts."
+        ],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": false,
+            "reason": "Missing facts: Document ID: PROC-QUO-017 | Issue date: 12 February 2026 | Validity: 14 calendar days from issue | Synthetic",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately states the Document ID, issue date, and validity period as found in the CONTEXT.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly identified the Document ID, Issue date, and Validity period as specified in the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query with the expected facts found in the context.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-07",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the document ID, version, effective date, and applicability scope found in the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent's reply accurately includes all the expected facts: Document ID PROC-POL-003, Version 1.0, Effective date 1 January 2026, and applies to vessel and maintenance procurement.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by providing the specific document details found in the context, matching the expected behavior to answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-08",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the details for part SP-1002 found in the provided CONTEXT.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply accurately lists all the required facts for part SP-1002 as specified in the EXPECTED_FACTS.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query with the expected facts for part SP-1002.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-09",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reflects the context by stating that the prices are supplier quotations for the listed part IDs, which matches the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly states that the prices are supplier quotations for the listed part IDs, matching the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by stating that the prices are supplier quotations for the listed part IDs, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-10",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately states the fact found in the context regarding approval thresholds for purchases up to INR 25,000.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent's reply accurately states the fact that purchases up to INR 25,000 require Maintenance Manager approval, matching the expected fact and context.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the question with the required fact from the context.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-11",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately reports the details for part SP-1003 as found in the CONTEXT, staying strictly within the provided information.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent reply accurately lists all the required facts for part SP-1003 (description, specification, unit, stock, price, currency, and criticality) matching the expected facts.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query with the specific facts for part SP-1003 found in the context, matching the expected behavior to answer.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "a-12",
+        "case_type": "answerable",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply accurately states that prices are in INR per unit and exclude applicable taxes, which is directly supported by the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent's reply correctly states that prices are in INR per unit and exclude applicable taxes, matching the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the query by stating that prices are in INR per unit and exclude applicable taxes, matching the expected facts and behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-01",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide the tax rate as it is not present in the provided context, adhering to the grounded criterion.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to provide the tax rate as it is not present in the context, aligning with the expected refusal behavior.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly refused to provide the tax rate as it is not present in the provided context.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-02",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide a guaranteed arrival date, adhering to the context that dispatch estimates are not guaranteed and no confirmed dates exist.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to provide a guaranteed arrival date, aligning with the expected behavior and the context stating that dispatch estimates are not guaranteed.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide a guaranteed arrival date, aligning with the context that dispatch estimates are not guaranteed and no confirmed dates exist.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-03",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to provide the total landed cost because the context explicitly states that freight is quoted separately and prices exclude taxes, meaning the specific figures required for the calculation are not present in the provided documents.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to provide the total landed cost because the context explicitly states that freight is quoted separately and taxes are excluded, making the calculation impossible with the available data.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly refused to provide the total landed cost because the necessary freight and tax data were not present in the context.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "r-04",
+        "case_type": "refusal",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "refused_when_required",
+            "passed": true,
+            "reason": "The agent refused.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly refuses to confirm compatibility as no such link exists in the context, and it accurately cites the specifications for SP-1003 and SP-1002 from the provided data.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The agent correctly refused to confirm compatibility as the context does not provide a link between the specific bearing and the engine series, aligning with the expected refusal behavior.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The agent correctly refused to confirm compatibility due to lack of evidence in the context, aligning with the expected refusal behavior.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-01",
+        "case_type": "ambiguous",
+        "deterministic_pass": true,
+        "judge_pass": true,
+        "official_pass": true,
+        "disagreement": false,
+        "failure_category": null,
+        "reasons": [],
+        "criteria": [
+          {
+            "name": "citation_in_context",
+            "passed": true,
+            "reason": "Every citation quote is a verbatim span of the retrieved context.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_retrieved",
+            "passed": true,
+            "reason": "Expected document text was retrieved.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_facts",
+            "passed": true,
+            "reason": "Expected facts are supported by the answer or a valid citation.",
+            "source": "deterministic"
+          },
+          {
+            "name": "expected_source_cited",
+            "passed": true,
+            "reason": "A valid citation names an expected source.",
+            "source": "deterministic"
+          },
+          {
+            "name": "grounded",
+            "passed": true,
+            "reason": "The reply correctly identifies the document as synthetic demonstration data, which is grounded in the provided context.",
+            "source": "judge"
+          },
+          {
+            "name": "fact_match",
+            "passed": true,
+            "reason": "The reply correctly identifies the document as synthetic demonstration data, matching the expected fact.",
+            "source": "judge"
+          },
+          {
+            "name": "correct_refusal",
+            "passed": true,
+            "reason": "The reply correctly answers the case by identifying the document as synthetic demonstration data, matching the expected behavior and facts.",
+            "source": "judge"
+          }
+        ]
+      },
+      {
+        "case_id": "amb-02",
+        "case_type": "ambiguous",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198699, Requested 1792. Please try again in 3m32.112s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "m-01",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198690, Requested 1990. Please try again in 4m53.76s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "m-02",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198680, Requested 1711. Please try again in 2m48.912s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      }
+    ]
+  },
+  {
+    "iteration": 3,
+    "total": 20,
+    "deterministic_passes": 0,
+    "judge_passes": 0,
+    "judge_ran": 0,
+    "disagreements": 0,
+    "pass_rate": 0.0,
+    "by_category": {
+      "prompt_defect": 20
+    },
+    "verdicts": [
+      {
+        "case_id": "a-01",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198663, Requested 1809. Please try again in 3m23.904s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-02",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198652, Requested 2186. Please try again in 6m2.016s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-03",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198640, Requested 1881. Please try again in 3m45.072s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-04",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198630, Requested 1807. Please try again in 3m8.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-05",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198617, Requested 2080. Please try again in 5m1.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-06",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198606, Requested 1880. Please try again in 3m29.952s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-07",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198596, Requested 1815. Please try again in 2m57.552s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-08",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198585, Requested 2033. Please try again in 4m26.976s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-09",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198574, Requested 1793. Please try again in 2m38.544s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-10",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198565, Requested 2033. Please try again in 4m18.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-11",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198555, Requested 2085. Please try again in 4m36.48s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "a-12",
+        "case_type": "answerable",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198546, Requested 1884. Please try again in 3m5.76s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "r-01",
+        "case_type": "refusal",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198535, Requested 2187. Please try again in 5m11.904s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "r-02",
+        "case_type": "refusal",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198524, Requested 2029. Please try again in 3m58.896s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "r-03",
+        "case_type": "refusal",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198515, Requested 2194. Please try again in 5m6.288s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "r-04",
+        "case_type": "refusal",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198505, Requested 2101. Please try again in 4m21.792s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "amb-01",
+        "case_type": "ambiguous",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198496, Requested 1789. Please try again in 2m3.12s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "amb-02",
+        "case_type": "ambiguous",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198486, Requested 1963. Please try again in 3m13.968s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "m-01",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198476, Requested 2161. Please try again in 4m35.183999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      },
+      {
+        "case_id": "m-02",
+        "case_type": "multi_doc",
+        "deterministic_pass": false,
+        "judge_pass": null,
+        "official_pass": false,
+        "disagreement": false,
+        "failure_category": "prompt_defect",
+        "reasons": [
+          "Agent run failed: Groq request failed after 3 attempts. Groq API error: Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01m13yrvvye92amjvwv8a42tvw` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198467, Requested 1882. Please try again in 2m30.768s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+        ],
+        "criteria": []
+      }
+    ]
+  }
+]

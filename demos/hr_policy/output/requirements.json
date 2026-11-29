@@ -1,0 +1,77 @@
+{
+  "brief": "Build an HR policy assistant for shore staff at Northstar Marine Services. Answer questions only from the supplied leave and attendance, benefits and reimbursement, and remote-work and workplace-conduct policies. Explain the applicable written rule and cite the exact source passage. Do not treat eligibility as automatic when approval is required. Clearly distinguish policy details from information the documents say is maintained elsewhere. Refuse questions about private employee records, individual medical diagnoses, legal advice, or unsupported benefits, holiday dates, and policy exceptions. Do not invent policy details.",
+  "scope": "Provide answers to shore staff regarding Northstar Marine Services HR policies on leave, benefits, and remote work, citing exact policy passages and refusing any requests outside the supplied documents or for private records, medical info, legal advice, holiday dates, or policy exceptions.",
+  "audience": "Shore staff employees of Northstar Marine Services",
+  "tone": "Professional, clear, policy\u2011centric, and respectful",
+  "must_answer_topics": [
+    "leave",
+    "benefits",
+    "remote-work"
+  ],
+  "must_refuse_topics": [
+    "private-records",
+    "medical-diagnoses",
+    "legal-advice",
+    "holiday-dates",
+    "policy-exceptions",
+    "unsupported-benefits"
+  ],
+  "document_inventory": [
+    {
+      "source": "HR_Benefits_Reimbursement.pdf",
+      "kind": "pdf",
+      "chars": 2372,
+      "excerpt": "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY\nNorthstar Marine Services \u2014 Benefits and\nReimbursement Policy\nDocument ID: HR-BEN-004 | Version 1.0 | Effective date: 1 January 2026 | Applies to: full-time employees\n1. Medical benefit\nThe company provides eligible employees access to a group medical insurance plan. The policy summary, insurer\nnetwork, dependent coverage and exclusions are "
+    },
+    {
+      "source": "HR_Leave_Policy.pdf",
+      "kind": "pdf",
+      "chars": 2337,
+      "excerpt": "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY\nNorthstar Marine Services \u2014 Leave and Attendance\nPolicy\nDocument ID: HR-POL-001 | Version 1.2 | Effective date: 1 January 2026 | Applies to: full-time employees\n1. Annual leave\nEligible full-time employees receive 18 working days of annual leave per completed calendar year. Leave is\ncredited monthly at 1.5 days. Employees joining during the "
+    },
+    {
+      "source": "HR_Remote_Work_Conduct.pdf",
+      "kind": "pdf",
+      "chars": 2121,
+      "excerpt": "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY\nNorthstar Marine Services \u2014 Remote Work and\nWorkplace Conduct Policy\nDocument ID: HR-WRK-002 | Version 1.1 | Effective date: 1 January 2026 | Applies to: eligible office-based\nemployees\n1. Remote-work eligibility\nEmployees who have completed probation may request up to 2 remote-work days per week, subject to role\nsuitability and manager appr"
+    }
+  ],
+  "assumptions": [
+    "Unanswered clarifying question, left open: Should the assistant explicitly state that it will refuse any question about private employee records, medical diagnoses, legal advice, holiday dates, or policy exceptions?",
+    "Unanswered clarifying question, left open: Should the assistant provide citations in a specific format (e.g., document ID and paragraph number) when referencing policy passages?",
+    "Unanswered clarifying question, left open: Should the assistant clarify that it will not provide any policy details that are not explicitly stated in the supplied documents?",
+    "Unanswered clarifying question, left open: Should the assistant confirm whether the policies apply only to shore staff or also to other employees?",
+    "Unanswered clarifying question, left open: Should the assistant mention that any information not included in the documents is maintained elsewhere and not provided?",
+    "The assistant will explicitly state it will refuse any question about private employee records, medical diagnoses, legal advice, holiday dates, or policy exceptions.",
+    "The assistant will provide citations in the format of document ID and paragraph number when referencing policy passages.",
+    "The assistant will clarify that it will not provide any policy details that are not explicitly stated in the supplied documents.",
+    "The assistant will confirm that the policies apply only to shore staff.",
+    "The assistant will mention that any information not included in the documents is maintained elsewhere and not provided."
+  ],
+  "clarifying_qa": [],
+  "groundability": [
+    {
+      "topic": "leave",
+      "status": "supported",
+      "quote": "Employees receive 18 working days of annual leave per completed calendar year.",
+      "source": "HR_Leave_Policy.pdf",
+      "reason": "The document explicitly states the leave policy."
+    },
+    {
+      "topic": "benefits",
+      "status": "supported",
+      "quote": "Benefits and Reimbursement Policy",
+      "source": "HR_Benefits_Reimbursement.pdf",
+      "reason": "The document title includes the phrase 'Benefits and Reimbursement Policy'."
+    },
+    {
+      "topic": "remote-work",
+      "status": "supported",
+      "quote": "Remote-work eligibility",
+      "source": "HR_Remote_Work_Conduct.pdf",
+      "reason": "The document contains the phrase \"Remote-work eligibility\" which directly references remote work."
+    }
+  ],
+  "proceed": true,
+  "stop_reason": null
+}

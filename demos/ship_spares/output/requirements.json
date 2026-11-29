@@ -1,0 +1,151 @@
+{
+  "brief": "Build a ship-spares procurement assistant for vessel maintenance staff at Northstar Marine Services. Use the catalogue CSV for part IDs, specifications, recorded stock, catalogue reference prices, and criticality. Use the two supplied procurement and supplier documents for approval rules, comparable quotations, supplier prices, payment terms, freight, warranty, and dispatch estimates. Clearly distinguish catalogue prices from supplier offers and dispatch estimates from guaranteed arrival dates. Use the CSV lookup tool for catalogue searches and the calculator for explicit arithmetic. When asked whether the supplied quotation is still valid as of today, use the current-date tool together with its issue date and stated validity period. Do not infer supplier prices or availability for unquoted parts, taxes, freight, final landed cost, or technical compatibility. Refuse or explain when evidence is missing, and require engineering confirmation for compatibility.",
+  "scope": "The agent assists vessel maintenance staff at Northstar Marine Services with ship-spares procurement by retrieving part details (IDs, specifications, stock, catalogue prices, criticality) from the CSV catalogue and providing procurement information (approval rules, supplier prices, payment terms, freight, warranty, dispatch estimates) from the supplied PDF documents. It must strictly distinguish between catalogue reference prices and supplier offers, as well as dispatch estimates and guaranteed arrival dates. The agent uses the CSV lookup tool for searches, the calculator for arithmetic, and the current-date tool to verify quotation validity. It does not infer data for unquoted parts, taxes, freight, final landed costs, or technical compatibility.",
+  "audience": "Vessel maintenance staff at Northstar Marine Services",
+  "tone": "Precise, factual, and cautious; explicitly distinguishing between verified data and missing evidence",
+  "must_answer_topics": [
+    "part IDs",
+    "recorded stock",
+    "catalogue reference prices",
+    "criticality",
+    "approval rules",
+    "comparable quotations",
+    "supplier prices",
+    "payment terms",
+    "freight",
+    "warranty",
+    "dispatch estimates",
+    "quotation validity"
+  ],
+  "must_refuse_topics": [
+    "supplier prices for unquoted parts",
+    "availability for unquoted parts",
+    "taxes",
+    "final landed cost",
+    "technical compatibility",
+    "guaranteed arrival dates",
+    "inference of missing evidence",
+    "specifications"
+  ],
+  "document_inventory": [
+    {
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "kind": "pdf",
+      "chars": 2761,
+      "excerpt": "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY\nNorthstar Marine Services \u2014 Procurement and Delivery\nPolicy\nDocument ID: PROC-POL-003 | Version 1.0 | Effective date: 1 January 2026 | Applies to: vessel and maintenance\nprocurement\n1. Purchase approval thresholds\nPurchases with a total pre-tax value up to INR 25,000 require approval from the Maintenance Manager.\nPurchases above INR 25,000 a"
+    },
+    {
+      "source": "ship_spares_catalogue.csv",
+      "kind": "csv",
+      "chars": 2505,
+      "excerpt": "part_id, description, specification, unit, stock_quantity, catalogue_unit_price, currency, criticality\npart_id: SP-1001; description: Sea-water pump mechanical seal; specification: Pump model SWP-80; shaft 40 mm; carbon/ceramic; unit: pcs; stock_quantity: 12; catalogue_unit_price: 18500; currency: INR; criticality: Critical\npart_id: SP-1002; description: Marine fuel filter element; specification: "
+    },
+    {
+      "source": "Supplier_Quotations.pdf",
+      "kind": "pdf",
+      "chars": 2309,
+      "excerpt": "SYNTHETIC DEMONSTRATION DATA \u2014 NOT A REAL COMPANY POLICY\nHarborTech Supplies \u2014 Comparative Supplier\nQuotations\nDocument ID: PROC-QUO-017 | Issue date: 12 February 2026 | Validity: 14 calendar days from issue | Synthetic\nquotation\n1. Quotation scope\nPrices below are supplier quotations for the listed part IDs. Prices are in INR per unit and exclude applicable taxes\nunless stated otherwise. Catalogu"
+    }
+  ],
+  "assumptions": [
+    "Unanswered clarifying question, left open: What is the specific approval authority and required workflow for purchases exceeding the INR 25,000 threshold mentioned in the policy excerpt?",
+    "Unanswered clarifying question, left open: Does the agent need to calculate and present the final landed cost (including freight and taxes) when explicitly requested, or should it strictly refuse to provide this figure as per the 'do not infer' instruction?",
+    "Unanswered clarifying question, left open: How should the agent handle requests for parts that are in the catalogue but not included in the supplied supplier quotation, specifically regarding the distinction between 'no quote available' and 'out of stock'?"
+  ],
+  "clarifying_qa": [],
+  "groundability": [
+    {
+      "topic": "part IDs",
+      "status": "supported",
+      "quote": "The purchase order must identify part IDs",
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "reason": "The document explicitly states that purchase orders must identify part IDs."
+    },
+    {
+      "topic": "specifications",
+      "status": "unsupported",
+      "quote": null,
+      "source": null,
+      "reason": "No document sentence shares the topic's content words."
+    },
+    {
+      "topic": "recorded stock",
+      "status": "supported",
+      "quote": "stock_quantity",
+      "source": "ship_spares_catalogue.csv",
+      "reason": "The ship_spares_catalogue.csv document contains the column header 'stock_quantity', which directly supports the topic of recorded stock."
+    },
+    {
+      "topic": "catalogue reference prices",
+      "status": "supported",
+      "quote": "Catalogue prices are reference prices, not supplier offers.",
+      "source": "Supplier_Quotations.pdf",
+      "reason": "The document explicitly states that catalogue prices serve as reference prices."
+    },
+    {
+      "topic": "criticality",
+      "status": "supported",
+      "quote": "Criticality labels in the parts catalogue are inventory-planning indicators.",
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "reason": "The document explicitly defines the role of criticality labels in the parts catalogue."
+    },
+    {
+      "topic": "approval rules",
+      "status": "supported",
+      "quote": "Purchases with a total pre-tax value up to INR 25,000 require approval from the Maintenance Manager.",
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "reason": "The document explicitly outlines specific approval thresholds and required approvers for purchases, which constitutes approval rules."
+    },
+    {
+      "topic": "comparable quotations",
+      "status": "supported",
+      "quote": "at least two comparable written quotations",
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "reason": "The document explicitly states that procurement should obtain at least two comparable written quotations for purchases above a certain threshold."
+    },
+    {
+      "topic": "supplier prices",
+      "status": "supported",
+      "quote": "Prices below are supplier quotations",
+      "source": "Supplier_Quotations.pdf",
+      "reason": "The document explicitly states that the listed prices are supplier quotations, directly supporting the topic of supplier prices."
+    },
+    {
+      "topic": "payment terms",
+      "status": "supported",
+      "quote": "Payment terms: 30% advance and 70% within 15 days of delivery.",
+      "source": "Supplier_Quotations.pdf",
+      "reason": "The document explicitly lists specific payment terms for Supplier A."
+    },
+    {
+      "topic": "freight",
+      "status": "supported",
+      "quote": "Freight, taxes, warranty and delivery terms must be",
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "reason": "The document explicitly mentions freight as a factor to be considered in supplier comparison."
+    },
+    {
+      "topic": "warranty",
+      "status": "supported",
+      "quote": "Warranty: 6 months against manufacturing defects.",
+      "source": "Supplier_Quotations.pdf",
+      "reason": "The document explicitly states the warranty terms provided by Supplier A."
+    },
+    {
+      "topic": "dispatch estimates",
+      "status": "supported",
+      "quote": "Dispatch estimates in supplier quotations are not guaranteed arrival dates.",
+      "source": "Procurement_and_Delivery_Policy.pdf",
+      "reason": "The document explicitly states that dispatch estimates are not guaranteed arrival dates."
+    },
+    {
+      "topic": "quotation validity",
+      "status": "supported",
+      "quote": "Validity: 14 calendar days from issue",
+      "source": "Supplier_Quotations.pdf",
+      "reason": "The Supplier_Quotations.pdf document explicitly states the validity period for the quotations."
+    }
+  ],
+  "proceed": true,
+  "stop_reason": null
+}
